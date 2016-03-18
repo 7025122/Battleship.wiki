@@ -1,4 +1,4 @@
-ship images
+Ship images
 * Aircraft carrier: size 5
 * Battle ship: size 4
 * Submarine: size 3

@@ -6,6 +6,8 @@ Ship images
 * Patrol boat: size 2
 
 Sound
+* Background War Music
+* Ambiance sound (seagulls, waves)
 * "Missed" sound
 * "Hit" sound
 * "You sunk my battle ship" sound
@@ -18,5 +20,5 @@ Grid
 * Player's ships grid
 
 Other
-* missile image
-* explosion image
+* Missile image
+* Explosion image

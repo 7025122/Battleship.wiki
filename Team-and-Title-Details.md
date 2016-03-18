@@ -1,7 +1,7 @@
-Game: Battleship
+Game: Classic Battleship
 
-Team Members
-* Ron
+Team Members:
+* Vinal Anand (Ron) - 7025122
 * Brodie
 * Jason
 * Errol

@@ -1,0 +1,1 @@
+Battleship is a PC turn-based guessing game where two players have a fleet of ships positioned somewhere on a 10-by-10 grid (A-J, 1-10) and attempt to guess the locations of the opponent's fleet of ships as targets for a naval attack. The aim of the game is to be the first to hit each of the opponent's ships in each space in the grid they occupy and destroy them.

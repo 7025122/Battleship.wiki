@@ -8,10 +8,10 @@ Different Types of ships:
 
 ![](http://www.battleshiponline.org/uartwork/battleship_game.png) 
 
-5 Square size = Aircraft carrier
-4 Square size = Battleship
-3 Square size = Submarine or Destroyer 
-2 Square size = Patrol boat 
+-5 Square size = Aircraft carrier
+-4 Square size = Battleship
+-3 Square size = Submarine or Destroyer 
+-2 Square size = Patrol boat 
 
 After each player has positioned there ships the game begins in a series of rounds. Each round one player takes there turn at a time. During that players turn he or she announces a target on the opponent's grid which they are shooting at. The opponent announces where or not the square has a ship in that square, if there is no ship the opponents says "Miss" and the player marks that grid with a white peg. If the square contains a ship the opponent says "Hit" they mark that square with a red peg.
 
